@@ -1,9 +1,11 @@
 <Project>
 
   <PropertyGroup>
-    <VersionBase>0.6.8.1</VersionBase>
+    <VersionBase>0.6.8.1.1</VersionBase>
     <FrameworkBase>net10.0</FrameworkBase>
-    <VersionPrefix>$(VersionBase)</VersionPrefix>
+    <!-- .NET versions have up to four parts. This patch release keeps the one it is based on, for plugins and the updater. -->
+    <VersionPrefix>0.6.8.1</VersionPrefix>
+    <InformationalVersion>$(VersionBase)$(VersionSuffix)</InformationalVersion>
     <Version Condition="$(VersionSuffix.StartsWith('+'))">$(VersionPrefix)$(VersionSuffix)</Version>
     <Version Condition="$(VersionSuffix.StartsWith('-'))">$(VersionPrefix)$(VersionSuffix)</Version>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
