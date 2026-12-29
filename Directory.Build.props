@@ -1,7 +1,7 @@
 <Project>
 
   <PropertyGroup>
-    <VersionBase>0.6.8.1.1</VersionBase>
+    <VersionBase>0.6.8.1.2</VersionBase>
     <FrameworkBase>net10.0</FrameworkBase>
     <!-- .NET versions have up to four parts. This patch release keeps the one it is based on, for plugins and the updater. -->
     <VersionPrefix>0.6.8.1</VersionPrefix>
